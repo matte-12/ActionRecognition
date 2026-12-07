@@ -11,6 +11,10 @@ The system combines motion-based segmentation, handcrafted spatial and temporal 
 
 Developed by **Matteo Gidoni** as a Computer Vision final project (September 2026).
 
+## Project Report
+
+[Read the full project report](Human_Action_Recognition_Project.pdf)
+
 ## Results at a glance
 
 | Metric | Result |
